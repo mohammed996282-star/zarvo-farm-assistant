@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+  body {
+    @apply bg-cream-100 text-leaf-950 antialiased;
+    font-feature-settings: 'ss01';
+  }
+  input,
+  select,
+  textarea,
+  button {
+    font: inherit;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl bg-white shadow-card border border-leaf-100/60;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-leaf-500 focus-visible:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-leaf-600 text-white hover:bg-leaf-700 hover:shadow-card-lift active:scale-[0.98];
+  }
+  .btn-secondary {
+    @apply btn bg-leaf-100 text-leaf-800 hover:bg-leaf-200 active:scale-[0.98];
+  }
+  .btn-ghost {
+    @apply btn text-leaf-700 hover:bg-leaf-100 active:scale-[0.98];
+  }
+  .btn-danger {
+    @apply btn bg-chilli-100 text-chilli-600 hover:bg-red-200 active:scale-[0.98];
+  }
+  .field {
+    @apply w-full rounded-xl border border-leaf-200 bg-cream-50 px-3.5 py-2.5 text-sm text-leaf-950 placeholder:text-leaf-900/40 focus:border-leaf-500 focus:outline-none focus:ring-2 focus:ring-leaf-500/20 transition;
+  }
+  .field-label {
+    @apply block text-xs font-semibold uppercase tracking-wide text-leaf-800/70 mb-1.5;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+}
